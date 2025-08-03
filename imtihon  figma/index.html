@@ -1,0 +1,560 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+    <header class="bg-white shadow hidden md:block">
+        <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+        <div class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center space-x-2">
+                <img src="./img/logo (2).svg" alt="Logo" class="h-8 w-auto" />
+                <span class="sr-only">Khan Academy</span>
+            </div>
+
+            <nav class="flex items-center space-x-6 text-sm text-gray-700 font-bold">
+                <a href="#" class="hover:text-blue-600">Asosiy</a>
+
+                <div class="relative group flex items-center space-x-1 hover:text-blue-600 cursor-pointer">
+                    <span>Kurslarimiz</span>
+                    <svg class="w-4 h-4 group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                    <div
+                        class="absolute hidden group-hover:block bg-white border rounded shadow-md mt-8 py-2 w-40 z-10">
+                        <a href="#" class="block px-4 py-2 hover:bg-gray-100">Frontend</a>
+                        <a href="#" class="block px-4 py-2 hover:bg-gray-100">Backend</a>
+                        <a href="#" class="block px-4 py-2 hover:bg-gray-100">Data Science</a>
+                        <a href="#" class="block px-4 py-2 hover:bg-gray-100">UI/UX</a>
+                    </div>
+                </div>
+
+                <a href="#" class="hover:text-blue-600">Blog</a>
+                <a href="#" class="hover:text-blue-600">Biz haqimizda</a>
+                <a href="#" class="hover:text-blue-600">Bog'lanish</a>
+
+                <div class="relative group flex items-center space-x-1 hover:text-blue-600 cursor-pointer">
+                    <span>EN</span>
+                    <svg class="w-4 h-4 group-hover:rotate-180 transition-transform" fill="none" stroke="currentColor"
+                        viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                    </svg>
+                    <div
+                        class="absolute hidden group-hover:block bg-white border rounded shadow-md mt-8 py-2 w-20 z-10">
+                        <a href="#" class="block px-4 py-2 hover:bg-gray-100">TOJ</a>
+                        <a href="#" class="block px-4 py-2 hover:bg-gray-100">RU</a>
+                        <a href="#" class="block px-4 py-2 hover:bg-gray-100">EN</a>
+                    </div>
+                </div>
+
+                <a href="/login" class="flex items-center space-x-1 px-4 py-2 bg-gray-100 hover:bg-gray-200 rounded">
+                    <svg class="w-4 h-4 text-gray-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                    </svg>
+                    <span>Kirish</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="text-center py-20 px-4 bg-gray-50">
+        <h1 class="text-4xl md:text-5xl font-bold text-blue-600 mb-4">
+            Dasturlashni <span class="text-gray-800">biz bilan qulay muhitda o‘rganing</span>
+        </h1>
+
+        <p class="text-gray-600 max-w-2xl mx-auto mb-8 text-base md:text-lg">
+            Khan Academy – bu siz izlagan akademiya bo‘lib, undan siz juda qisqa muddatda istalgan dasturlash sohasida
+            Junior darajasiga chiqishingiz mumkin!
+        </p>
+
+        <div class="flex justify-center space-x-4 mb-8">
+            <a href="#" class="px-6 py-3 bg-blue-600 text-white rounded hover:bg-blue-700 transition">Boshlash</a>
+            <a href="#" class="px-6 py-3 bg-gray-100 text-gray-800 rounded hover:bg-gray-200 transition">GitHub</a>
+        </div>
+
+        <div class="flex justify-center">
+            <img src="./img/tasdiqlangan .svg" alt="Tasdiqlov Badge" class="h-20 w-auto" />
+        </div>
+
+    </section>
+
+    <section class="py-20 px-4 bg-white">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-800">
+                Kam vaqtda <span class="text-blue-600">ko‘proq o‘rganish</span>
+            </h2>
+            <p class="text-gray-600 mt-4 max-w-2xl mx-auto">
+                Khan akademiyasida juda qisqa muddatda istalgan dasturlash sohasida Junior darajasiga chiqa olasiz
+            </p>
+        </div>
+
+        <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+            <div class="relative rounded-lg overflow-hidden shadow-lg">
+                <img src="./img/vedio.png" alt="Video Preview" class="w-full">
+                <div class="absolute inset-0 flex items-center justify-center">
+                    <div class="bg-white bg-opacity-70 rounded-full p-4">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 text-gray-800" fill="currentColor"
+                            viewBox="0 0 20 20">
+                            <path d="M6.5 5.5v9l7-4.5-7-4.5z" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border rounded-lg p-6 shadow-md">
+                <div class="bg-white rounded-lg overflow-hidden shadow">
+                    <img src="./img/card.svg" alt="Room Image" class="w-full h-48 object-cover">
+                    <div class="p-4">
+                        <div class="flex flex-wrap items-center gap-2 mb-2 text-sm font-semibold text-blue-600">
+                            <span class="bg-blue-100 text-blue-600 px-2 py-0.5 rounded">PLUS</span>
+                            <span class="text-blue-600">VERIFIED</span>
+                            <span class="text-blue-600">CAPE TOWN</span>
+                        </div>
+                        <h3 class="text-gray-800 text-lg font-bold">Modern, Chic Penthouse</h3>
+                        <p class="text-gray-600">$119/night</p>
+                        <div class="flex items-center mt-2">
+                            <div class="text-yellow-400 flex items-center mr-2">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09L5.5 12 1 7.91l6.061-.89L10 2l2.939 5.02L19 7.91 14.5 12l1.378 6.09z" />
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09L5.5 12 1 7.91l6.061-.89L10 2l2.939 5.02L19 7.91 14.5 12l1.378 6.09z" />
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09L5.5 12 1 7.91l6.061-.89L10 2l2.939 5.02L19 7.91 14.5 12l1.378 6.09z" />
+                                </svg>
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09L5.5 12 1 7.91l6.061-.89L10 2l2.939 5.02L19 7.91 14.5 12l1.378 6.09z" />
+                                </svg>
+                                <svg class="w-5 h-5 fill-current opacity-30" viewBox="0 0 20 20">
+                                    <path
+                                        d="M10 15l-5.878 3.09L5.5 12 1 7.91l6.061-.89L10 2l2.939 5.02L19 7.91 14.5 12l1.378 6.09z" />
+                                </svg>
+                            </div>
+                            <span class="text-gray-600 text-sm">4.5 (190)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- ---------------------------------------------------- -->
+    <section class="bg-[#f9fbfd] py-20 px-4">
+        <div class="text-center mb-12">
+            <h2 class="text-4xl md:text-5xl font-bold text-gray-800">
+                Bizning ustun <span class="text-blue-600">jihatlarimiz</span>
+            </h2>
+            <p class="text-gray-500 mt-4">
+                Quyida bizning ustun jihatlarimiz bilan tanishing
+            </p>
+        </div>
+
+        <div class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+            <div
+                class="bg-white rounded-xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+                <div class="w-10 h-10 rounded-full bg-[#e6f0fc] flex items-center justify-center mb-4">
+                    <img src="./img/yarim oy.svg" alt="icon" class="w-5 h-5">
+                </div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-2">Kuchli Mentorlar</h3>
+                <p class="text-gray-500 text-sm">
+                    Webbrain UI strictly follows WAARIA standarts for all components strictly follows.
+                </p>
+            </div>
+
+            <div
+                class="bg-white rounded-xl p-6 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer ring-2 ring-blue-600">
+                <div class="w-10 h-10 rounded-full bg-blue-600 flex items-center justify-center mb-4">
+                    <img src="./img/rangli.svg" alt="icon" class="w-5 h-5 text-white">
+                </div>
+                <h3 class="text-lg font-semibold text-blue-600 mb-2">Muntazam o‘rganish</h3>
+                <p class="text-gray-500 text-sm">
+                    Webbrain UI strictly follows WAARIA standarts for all components strictly follows.
+                </p>
+            </div>
+
+            <div
+                class="bg-white rounded-xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+                <div class="w-10 h-10 rounded-full bg-[#e6f0fc] flex items-center justify-center mb-4">
+                    <img src="./img/yarim oy.svg" alt="icon" class="w-5 h-5">
+                </div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-2">Qulay muhit</h3>
+                <p class="text-gray-500 text-sm">
+                    Webbrain UI strictly follows WAARIA standarts for all components strictly follows.
+                </p>
+            </div>
+
+            <div
+                class="bg-white rounded-xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+                <div class="w-10 h-10 rounded-full bg-[#e6f0fc] flex items-center justify-center mb-4">
+                    <img src="./img/yarim oy.svg" alt="icon" class="w-5 h-5">
+                </div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-2">Intensiv Darslar</h3>
+                <p class="text-gray-500 text-sm">
+                    Webbrain UI strictly follows WAARIA standarts for all components strictly follows.
+                </p>
+            </div>
+
+            <div
+                class="bg-white rounded-xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+                <div class="w-10 h-10 rounded-full bg-[#e6f0fc] flex items-center justify-center mb-4">
+                    <img src="./img/yarim oy.svg" alt="icon" class="w-5 h-5">
+                </div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-2">Ahil Jamoa</h3>
+                <p class="text-gray-500 text-sm">
+                    Webbrain UI strictly follows WAARIA standarts for all components strictly follows.
+                </p>
+            </div>
+
+            <div
+                class="bg-white rounded-xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 cursor-pointer">
+                <div class="w-10 h-10 rounded-full bg-[#e6f0fc] flex items-center justify-center mb-4">
+                    <img src="./img/yarim oy.svg" alt="icon" class="w-5 h-5">
+                </div>
+                <h3 class="text-lg font-semibold text-gray-800 mb-2">Amaliy darslar</h3>
+                <p class="text-gray-500 text-sm">
+                    Webbrain UI strictly follows WAARIA standarts for all components strictly follows.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-16 px-4 max-w-screen-xl mx-auto overflow-hidden">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+
+            <div class="flex flex-col justify-between gap-4">
+                <div class="relative w-full h-[310px]">
+                    <img src="./img/loyha 1.svg" alt="Project 1"
+                        class="w-full h-full object-cover object-top rounded-xl shadow-md hover:scale-105 transition duration-300">
+                    <p class="absolute bottom-4 left-4 text-white font-semibold text-lg">Project Name</p>
+                </div>
+                <div class="relative w-full h-[310px]">
+                    <img src="./img/loyha2.svg" alt="Project 2"
+                        class="w-full h-full object-cover object-top rounded-xl shadow-md hover:scale-105 transition duration-300">
+                </div>
+            </div>
+
+            <div class="relative w-full h-[550px] md:col-span-2">
+                <img src="./img/loyha3.svg" alt="Project 3" class="w-full h-full object-cover rounded-xl shadow-md  ">
+            </div>
+
+        </div>
+    </section>
+
+    <section class="bg-[#0D6EFD] text-white py-16 px-4">
+        <div class="max-w-screen-xl mx-auto text-center space-y-4">
+            <h2 class="text-3xl md:text-4xl font-bold">Shiddat bilan o’sayotgan <span class="block">Khan Academy</span>
+            </h2>
+            <p class="text-sm md:text-base text-white/80">We’re dedicated to improving the experience and performance of
+                Webbrain UI</p>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 divide-x divide-white/30 pt-12 text-center">
+
+                <div class="px-4 space-y-2">
+                    <p class="text-3xl font-semibold">1.2M</p>
+                    <p class="text-sm text-white/80 flex justify-center items-center gap-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" stroke="currentColor"
+                            stroke-width="2" viewBox="0 0 24 24">
+                            <path d="M3 3h18v18H3V3z" />
+                        </svg>
+                        Download per month
+                    </p>
+                </div>
+
+
+                <div class="px-4 space-y-2">
+                    <p class="text-3xl font-semibold">25.1K</p>
+                    <p class="text-sm text-white/80 flex justify-center items-center gap-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" stroke="currentColor"
+                            stroke-width="2" viewBox="0 0 24 24">
+                            <path d="M12 2l4 4-4 4-4-4 4-4z" />
+                        </svg>
+                        GitHub stars
+                    </p>
+                </div>
+
+                <div class="px-4 space-y-2">
+                    <p class="text-3xl font-semibold">14</p>
+                    <p class="text-sm text-white/80 flex justify-center items-center gap-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" stroke="currentColor"
+                            stroke-width="2" viewBox="0 0 24 24">
+                            <path d="M16 8a6 6 0 11-12 0 6 6 0 0112 0z" />
+                            <path d="M2 22c0-4 8-4 8 0" />
+                        </svg>
+                        Core contributors
+                    </p>
+                </div>
+
+                <div class="px-4 space-y-2">
+                    <p class="text-3xl font-semibold">6.2K</p>
+                    <p class="text-sm text-white/80 flex justify-center items-center gap-1">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" fill="none" stroke="currentColor"
+                            stroke-width="2" viewBox="0 0 24 24">
+                            <path d="M18 8a6 6 0 11-12 0 6 6 0 0112 0z" />
+                            <path d="M2 22c0-4 8-4 8 0M14 22c0-4 8-4 8 0" />
+                        </svg>
+                        Discord members
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-[#F8FAFC] py-16 px-4">
+        <div class="max-w-screen-xl mx-auto text-center">
+            <h2 class="text-3xl md:text-4xl font-bold text-[#0F172A]">
+                Bizning professional <span class="text-[#2563EB]">jamoamiz</span>
+            </h2>
+            <p class="text-[#64748B] text-sm md:text-base mt-4">
+                A collection of websites and projects built with Webbrain UI
+            </p>
+
+            <div class="mt-6">
+                <button
+                    class="bg-[#2563EB] text-white py-2 px-5 rounded-md text-sm font-medium hover:bg-blue-600 transition flex items-center gap-2 mx-auto">
+                    Ko‘proq ko‘rish
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                    </svg>
+                </button>
+            </div>
+
+            <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6 justify-center">
+
+                <div class="bg-white rounded-lg shadow-sm w-[290px] h-[253px] overflow-hidden mx-auto">
+                    <img src="./img/ayol.svg" alt="Cameron Williamson" class="w-full h-[200px] object-cover" />
+                    <div class="py-2 text-center">
+                        <p class="font-semibold text-[#0F172A] text-sm">Cameron Williamson</p>
+                        <p class="text-xs text-[#64748B]">Backend Developer</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-sm w-[290px] h-[253px] overflow-hidden mx-auto relative">
+                    <img src="./img/person.svg" alt="Brooklyn Simmons" class="w-full h-[200px] object-cover" />
+                    <div
+                        class="absolute inset-0 bg-black/40 flex items-center justify-center gap-3 opacity-0 hover:opacity-100 transition">
+                        <a href="#"><img src="./img/telegram (1).svg" alt="" class="w-6 h-6" /></a>
+                        <a href="#"><img src="./img/facebook.svg" alt="" class="w-6 h-6" /></a>
+                        <a href="#"><img src="./img/linkedin.svg" alt="" class="w-6 h-6" /></a>
+                    </div>
+                    <div class="py-2 text-center bg-white">
+                        <p class="font-semibold text-[#0F172A] text-sm">Brooklyn Simmons</p>
+                        <p class="text-xs text-[#64748B]">Frontend Developer</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-sm w-[290px] h-[253px] overflow-hidden mx-auto">
+                    <img src="./img/woman2.svg" alt="Savannah Nguyen" class="w-full h-[200px] object-cover" />
+                    <div class="py-2 text-center">
+                        <p class="font-semibold text-[#0F172A] text-sm">Savannah Nguyen</p>
+                        <p class="text-xs text-[#64748B]">UX/UI Designer</p>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-lg shadow-sm w-[290px] h-[253px] overflow-hidden mx-auto">
+                    <img src="./img/person2.svg" alt="Darlene Robertson" class="w-full h-[200px] object-cover" />
+                    <div class="py-2 text-center">
+                        <p class="font-semibold text-[#0F172A] text-sm">Darlene Robertson</p>
+                        <p class="text-xs text-[#64748B]">Copywriter</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section class="bg-[#0A66C2] py-20 px-4 text-center text-white relative overflow-hidden">
+        <div class="max-w-screen-lg mx-auto">
+
+            <h2 class="text-3xl md:text-4xl font-bold mb-4">
+                Hamkorlik qilishga tayyormisiz?
+            </h2>
+            <p class="text-sm md:text-base text-[#E2E8F0] max-w-xl mx-auto">
+                Our maintainers devote their time, effort, and heart to ensure Webbrain UI keeps getting better. Support
+                us by donating to our collective
+            </p>
+
+            <div class="flex flex-col items-center gap-4 mt-10">
+
+                <div
+                    class="bg-white w-[360px] rounded-md shadow-lg px-4 py-3 flex items-center justify-between text-[#0F172A]">
+                    <div class="flex items-center gap-3">
+                        <img src="./img/logo (3).svg" alt="OC" class="w-8 h-8" />
+                        <div>
+                            <p class="text-sm font-medium">Open Collective</p>
+                            <p class="text-xs text-gray-500">Sponsor the Webbrain UI maintainers</p>
+                        </div>
+                    </div>
+                    <button
+                        class="bg-[#2563EB] text-white text-xs px-4 py-1 rounded-md font-semibold hover:bg-blue-600 transition">
+                        Sponsor
+                    </button>
+                </div>
+
+                <div
+                    class="bg-white w-[360px] rounded-md shadow-lg px-4 py-3 flex items-center justify-between text-[#0F172A]">
+                    <div class="flex items-center gap-3">
+                        <img src="./img/logo (3).svg" alt="OC" class="w-8 h-8" />
+                        <div>
+                            <p class="text-sm font-medium">Open Collective</p>
+                            <p class="text-xs text-gray-500">Sponsor the Webbrain UI maintainers</p>
+                        </div>
+                    </div>
+                    <button
+                        class="bg-[#2563EB] text-white text-xs px-4 py-1 rounded-md font-semibold hover:bg-blue-600 transition">
+                        Sponsor
+                    </button>
+                </div>
+            </div>
+
+            <div class="mt-14">
+                <h4 class="uppercase text-sm text-[#E2E8F0] font-medium tracking-wider mb-4">Organization Sponsors</h4>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <img src="./img/gogle2.svg" alt="Google" class="w-12 h-12 rounded-full bg-white p-2" />
+                    <img src="./img/gogle2.svg" alt="Google" class="w-12 h-12 rounded-full bg-white p-2" />
+                    <img src="./img/gogle2.svg" alt="Google" class="w-12 h-12 rounded-full bg-white p-2" />
+                    <img src="./img/gogle2.svg" alt="Google" class="w-12 h-12 rounded-full bg-white p-2" />
+                    <img src="./img/gogle2.svg" alt="Google" class="w-12 h-12 rounded-full bg-white p-2" />
+                    <img src="./img/gogle2.svg" alt="Google" class="w-12 h-12 rounded-full bg-white p-2" />
+                </div>
+            </div>
+
+            <div class="mt-10">
+                <h4 class="uppercase text-sm text-[#E2E8F0] font-medium tracking-wider mb-4">Individual Sponsors</h4>
+                <div class="flex justify-center gap-4 mt-6">
+                    <div class="w-12 h-12 rounded-full overflow-hidden">
+                        <img src="./img/person2.svg" alt="person" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="w-12 h-12 rounded-full overflow-hidden">
+                        <img src="./img/person.svg" alt="person" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="w-16 h-16 rounded-full overflow-hidden">
+                        <img src="./img/person3.svg" alt="Avatar" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="w-16 h-16 rounded-full overflow-hidden">
+                        <img src="./img/person4.svg" alt="Avatar" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="w-16 h-16 rounded-full overflow-hidden">
+                        <img src="./img/person5.svg" alt="Avatar" class="w-full h-full object-cover" />
+                    </div>
+                    <div class="w-16 h-16 rounded-full overflow-hidden">
+                        <img src="./img/person6.svg" alt="Avatar" class="w-full h-full object-cover" />
+                    </div>
+                </div>
+
+            </div>
+        </div>
+        </div>
+    </section>
+
+    <section class="bg-[#f9fbfd] py-24 text-center relative overflow-hidden">
+        <div class="container mx-auto px-4">
+            <h1 class="text-4xl md:text-5xl font-bold text-gray-800">
+                Biz <span class="text-blue-600">kuchlilarni</span> tayyorlaymiz!
+            </h1>
+            <p class="mt-4 text-gray-500 max-w-xl mx-auto">
+                Beautiful and responsive React components to build your <br />
+                application or marketing pages quicker.
+            </p>
+            <button
+                class="mt-6 px-6 py-3 bg-blue-600 text-white rounded-md shadow hover:bg-blue-700 transition inline-flex items-center gap-2">
+                Biz haqimizda
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+            </button>
+        </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-[#f9fbfd] text-gray-700">
+        <div class="bg-[#0d6efd] text-white py-6 px-4 flex flex-col md:flex-row justify-between items-center">
+            <div class="flex items-center gap-3">
+                <img src="/discord.svg" alt="Discord" class="h-8 w-8">
+                <div>
+                    <h2 class="text-lg font-bold">Biz bilan bog‘lanish</h2>
+                    <p class="text-sm font-medium">Feel free to ask questions, reports, issues and meet new people</p>
+                </div>
+            </div>
+            <button class="mt-4 md:mt-0 bg-white text-blue-600 px-4 py-2 rounded-md shadow font-semibold">#KhanAcademyga
+                qo‘shilish</button>
+        </div>
+        <div class="container mx-auto px-4 py-12 grid grid-cols-1 md:grid-cols-5 gap-8">
+            <div>
+                <div class="flex items-center gap-2">
+                    <img src="/logo.svg" alt="Logo" class="h-6 w-6">
+                    <div>
+                        <h3 class="text-xl font-bold text-gray-900">Khan</h3>
+                        <span class="text-blue-600 font-semibold">Academy</span>
+                    </div>
+                </div>
+                <p class="mt-4 text-sm font-medium">Istiklal street, Tashkent, Uzbekistan, 200136</p>
+                <div class="flex gap-3 mt-4">
+                    <img src="/facebook.svg" alt="Facebook" class="h-6 w-6">
+                    <img src="/instagram.svg" alt="Instagram" class="h-6 w-6">
+                    <img src="/twitter.svg" alt="Twitter" class="h-6 w-6">
+                    <img src="/linkedin.svg" alt="LinkedIn" class="h-6 w-6">
+                </div>
+            </div>
+
+            <div>
+                <h4 class="text-md font-bold mb-2">Support</h4>
+                <ul class="space-y-1 text-sm font-medium">
+                    <li>Team</li>
+                    <li>Careers</li>
+                    <li>Blog</li>
+                    <li>Security</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-md font-bold mb-2">Product</h4>
+                <ul class="space-y-1 text-sm font-medium">
+                    <li>Clinical Board</li>
+                    <li>News</li>
+                    <li>Events</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-md font-bold mb-2">Security</h4>
+                <ul class="space-y-1 text-sm font-medium">
+                    <li>Privacy Policy</li>
+                    <li>Terms & Conditions</li>
+                    <li>Events</li>
+                    <li>Contact</li>
+                </ul>
+            </div>
+
+          
+            <div>
+                <h4 class="text-md font-bold mb-2">Subscribe</h4>
+                <p class="text-sm font-medium mb-2">Subscribe to get the latest news from us</p>
+                <div class="flex items-center bg-white shadow px-2 py-1 rounded-md">
+                    <input type="email" placeholder="hello@gmail.com" class="flex-1 px-2 py-1 outline-none text-sm">
+                    <button class="p-2 text-white bg-blue-600 rounded-md">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4" fill="none" viewBox="0 0 24 24"
+                            stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    </body>
+
+</html>
